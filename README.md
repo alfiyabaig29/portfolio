@@ -59,7 +59,7 @@ PORTFOLIO/
 
 ## Contact
 
--  Email — alfiyabaig05@gmail.com
+-  Email — alfiyabaig2905@gmail.com
 -  LinkedIn — [linkedin.com/in/alfiya-baig-411406347](https://www.linkedin.com/in/alfiya-baig-411406347)
 -  GitHub — [github.com/alfiyabaig29](https://github.com/alfiyabaig29)
 
